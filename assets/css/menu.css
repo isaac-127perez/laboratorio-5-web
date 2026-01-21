@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-body{
+body {
     font-family: sans-serif;
     background-color: bisque;
 }
@@ -27,12 +27,12 @@ body{
     flex-wrap: wrap;
 }
 
-.nav-logo{
+.nav-logo img{
     width: 200px;
     height: auto;
 }
 
-.van-menu{
+.nav-menu{
     display: flex;
     gap: 16px;
     list-style: none;
